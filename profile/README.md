@@ -39,6 +39,11 @@ and `@coffeejson/react`.
 
 **coffeejson-swift** is the same core for Apple platforms, on Foundation alone.
 
+**skills** is the agent skill set, one per relationship to the format: changing
+it, adding it to a product, and turning a published source into a document.
+`npx skills add coffeejson-org/skills`, or install the whole set as a Claude
+Code plugin.
+
 ## Where it stands
 
 1.0, and early. The shape is settled. It stays open to change while
