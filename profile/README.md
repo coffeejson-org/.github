@@ -8,7 +8,7 @@ one locale reads correctly in another. No server to call, no account to make.
 
 ```json
 {
-  "coffeejson": "1.0",
+  "coffeejson": "1.1",
   "recipes": [
     {
       "title": "Everyday V60",
@@ -33,21 +33,27 @@ That is a whole valid document. Everything else is optional.
 
 ## The repositories
 
-**coffeejson** is the format: spec prose, JSON Schema, conformance fixtures,
-registries, the recipe corpus, and the TypeScript packages `@coffeejson/core`
-and `@coffeejson/react`.
+[**coffeejson**](https://github.com/coffeejson-org/coffeejson) is the format:
+spec prose, JSON Schema, conformance fixtures, registries, the recipe corpus,
+and the TypeScript packages `@coffeejson/core` and `@coffeejson/react`.
 
-**coffeejson-swift** is the same core for Apple platforms, on Foundation alone.
+[**coffeejson-swift**](https://github.com/coffeejson-org/coffeejson-swift) is
+the same core for Apple platforms, with no package dependencies.
 
-**skills** is the agent skill set, one per relationship to the format: changing
-it, adding it to a product, and turning a published source into a document.
+[**coffeejson-python**](https://github.com/coffeejson-org/coffeejson-python) is
+the same core for Python, on PyPI as
+[`coffeejson`](https://pypi.org/project/coffeejson/). `pip install coffeejson`.
+
+[**skills**](https://github.com/coffeejson-org/skills) is the agent skill set,
+one per relationship to the format: changing it, adding it to a product, and
+turning a published source into a document.
 `npx skills add coffeejson-org/skills`, or install the whole set as a Claude
 Code plugin.
 
 ## Where it stands
 
-1.0, and early. The shape is settled. It stays open to change while
-implementations are few, and
+Early. The shape is settled. A minor adds and corrects, a break waits for a
+major, and
 [what you can rely on today](https://github.com/coffeejson-org/coffeejson/blob/main/docs/spec/07-versioning.md#what-you-can-rely-on-today)
 says exactly which parts that covers.
 
