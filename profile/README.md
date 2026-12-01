@@ -44,10 +44,11 @@ the same core for Apple platforms, with no package dependencies.
 the same core for Python, on PyPI as
 [`coffeejson`](https://pypi.org/project/coffeejson/). `pip install coffeejson`.
 
-[**skills**](https://github.com/coffeejson-org/skills) is the agent skill set,
-one per relationship to the format: changing it, adding it to a product, and
-turning a published source into a document.
-`npx skills add coffeejson-org/skills`, or install the whole set as a Claude
+The agent skills, one per relationship to the format (changing it, adding it to
+a product, and turning a published source into a document), live in coffeejson
+under
+[`plugins/coffeejson`](https://github.com/coffeejson-org/coffeejson/tree/main/plugins/coffeejson).
+`npx skills add coffeejson-org/coffeejson`, or install the whole set as a Claude
 Code plugin.
 
 ## Where it stands
